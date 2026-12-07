@@ -1,7 +1,7 @@
 {
-  "comparedAt": "2026-11-30T20:14:17Z",
-  "oldProbedAt": "2026-11-23T22:28:05Z",
-  "newProbedAt": "2026-11-30T20:14:17Z",
+  "comparedAt": "2026-12-07T20:45:54Z",
+  "oldProbedAt": "2026-11-30T20:14:17Z",
+  "newProbedAt": "2026-12-07T20:45:54Z",
   "clubId": 78,
   "clubName": "Floorballbunnies",
   "watchFields": [
@@ -15,421 +15,219 @@
     "competitionName"
   ],
   "counts": {
-    "added": 9,
-    "removed": 7,
-    "changed": 3,
+    "added": 0,
+    "removed": 0,
+    "changed": 5,
     "cancellations": 0,
-    "totalEvents": 19
+    "totalEvents": 5
   },
-  "added": [
-    {
-      "id": 16233,
-      "game": {
-        "id": 16233,
-        "date": "2026-12-12",
-        "time": "13:54",
-        "venue": "PAHO Kurt Kucera Rundhalle",
-        "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies",
-        "awayTeam": "WFV Pink Panda",
-        "homeAway": "Home",
-        "opponent": "WFV Pink Panda",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 724,
-        "competitionName": "Wiener U12 Assist Meisterschaft"
-      },
-      "summary": "New game #16233: 2026-12-12 13:54 · Wiener U12 Assist Meisterschaft · vs WFV Pink Panda · PAHO Kurt Kucera Rundhalle"
-    },
-    {
-      "id": 17274,
-      "game": {
-        "id": 17274,
-        "date": "2027-01-16",
-        "time": "12:40",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "UHC Linz Weiß",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "UHC Linz Weiß",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "New game #17274: 2027-01-16 12:40 · OÖ U10 + Alpencup · vs UHC Linz Weiß · Rennerschule"
-    },
-    {
-      "id": 17275,
-      "game": {
-        "id": 17275,
-        "date": "2027-01-16",
-        "time": "13:00",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "FBC Dragons",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "FBC Dragons",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "New game #17275: 2027-01-16 13:00 · OÖ U10 + Alpencup · vs FBC Dragons · Rennerschule"
-    },
-    {
-      "id": 17277,
-      "game": {
-        "id": 17277,
-        "date": "2027-01-16",
-        "time": "13:40",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies",
-        "awayTeam": "Salzburg Star Bulls",
-        "homeAway": "Home",
-        "opponent": "Salzburg Star Bulls",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "New game #17277: 2027-01-16 13:40 · OÖ U10 + Alpencup · vs Salzburg Star Bulls · Rennerschule"
-    },
-    {
-      "id": 17280,
-      "game": {
-        "id": 17280,
-        "date": "2027-01-16",
-        "time": "14:40",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "UHC Alligator Rum",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "UHC Alligator Rum",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "New game #17280: 2027-01-16 14:40 · OÖ U10 + Alpencup · vs UHC Alligator Rum · Rennerschule"
-    },
-    {
-      "id": 17296,
-      "game": {
-        "id": 17296,
-        "date": "2027-03-14",
-        "time": "12:40",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "FBC Dragons",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "FBC Dragons",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "New game #17296: 2027-03-14 12:40 · OÖ U10 + Alpencup · vs FBC Dragons · Rennerschule"
-    },
-    {
-      "id": 17298,
-      "game": {
-        "id": 17298,
-        "date": "2027-03-14",
-        "time": "13:20",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies",
-        "awayTeam": "Salzburg Star Bulls",
-        "homeAway": "Home",
-        "opponent": "Salzburg Star Bulls",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "New game #17298: 2027-03-14 13:20 · OÖ U10 + Alpencup · vs Salzburg Star Bulls · Rennerschule"
-    },
-    {
-      "id": 17301,
-      "game": {
-        "id": 17301,
-        "date": "2027-03-14",
-        "time": "14:20",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "UHC Linz Rot",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "UHC Linz Rot",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "New game #17301: 2027-03-14 14:20 · OÖ U10 + Alpencup · vs UHC Linz Rot · Rennerschule"
-    },
-    {
-      "id": 17306,
-      "game": {
-        "id": 17306,
-        "date": "2027-03-14",
-        "time": "15:40",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "UHC Alligator Rum",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "UHC Alligator Rum",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "New game #17306: 2027-03-14 15:40 · OÖ U10 + Alpencup · vs UHC Alligator Rum · Rennerschule"
-    }
-  ],
-  "removed": [
-    {
-      "id": 16232,
-      "game": {
-        "id": 16232,
-        "date": "2026-12-12",
-        "time": "13:16",
-        "venue": "PAHO Kurt Kucera Rundhalle",
-        "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies",
-        "awayTeam": "WFV Pink Panda",
-        "homeAway": "Home",
-        "opponent": "WFV Pink Panda",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 724,
-        "competitionName": "Wiener U12 Assist Meisterschaft"
-      },
-      "summary": "Removed game #16232: was 2026-12-12 13:16 · Wiener U12 Assist Meisterschaft · vs WFV Pink Panda · PAHO Kurt Kucera Rundhalle"
-    },
-    {
-      "id": 17273,
-      "game": {
-        "id": 17273,
-        "date": "2027-01-16",
-        "time": "12:20",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "UHC Alligator Rum",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "UHC Alligator Rum",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "Removed game #17273: was 2027-01-16 12:20 · OÖ U10 + Alpencup · vs UHC Alligator Rum · Rennerschule"
-    },
-    {
-      "id": 17276,
-      "game": {
-        "id": 17276,
-        "date": "2027-01-16",
-        "time": "13:20",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies",
-        "awayTeam": "Salzburg Star Bulls",
-        "homeAway": "Home",
-        "opponent": "Salzburg Star Bulls",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "Removed game #17276: was 2027-01-16 13:20 · OÖ U10 + Alpencup · vs Salzburg Star Bulls · Rennerschule"
-    },
-    {
-      "id": 17278,
-      "game": {
-        "id": 17278,
-        "date": "2027-01-16",
-        "time": "14:00",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "UHC Linz Weiß",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "UHC Linz Weiß",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "Removed game #17278: was 2027-01-16 14:00 · OÖ U10 + Alpencup · vs UHC Linz Weiß · Rennerschule"
-    },
-    {
-      "id": 17297,
-      "game": {
-        "id": 17297,
-        "date": "2027-03-14",
-        "time": "13:00",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies",
-        "awayTeam": "Salzburg Star Bulls",
-        "homeAway": "Home",
-        "opponent": "Salzburg Star Bulls",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "Removed game #17297: was 2027-03-14 13:00 · OÖ U10 + Alpencup · vs Salzburg Star Bulls · Rennerschule"
-    },
-    {
-      "id": 17299,
-      "game": {
-        "id": 17299,
-        "date": "2027-03-14",
-        "time": "13:40",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "UHC Linz Weiß",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "UHC Linz Weiß",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "Removed game #17299: was 2027-03-14 13:40 · OÖ U10 + Alpencup · vs UHC Linz Weiß · Rennerschule"
-    },
-    {
-      "id": 17303,
-      "game": {
-        "id": 17303,
-        "date": "2027-03-14",
-        "time": "15:00",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "UHC Alligator Rum",
-        "awayTeam": "Floorballbunnies",
-        "homeAway": "Away",
-        "opponent": "UHC Alligator Rum",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
-      },
-      "summary": "Removed game #17303: was 2027-03-14 15:00 · OÖ U10 + Alpencup · vs UHC Alligator Rum · Rennerschule"
-    }
-  ],
+  "added": [],
+  "removed": [],
   "changed": [
     {
-      "id": 16612,
+      "id": 16334,
       "before": {
-        "id": 16612,
-        "date": "2026-12-19",
-        "time": null,
-        "venue": "Waidmannsdorf",
+        "id": 16334,
+        "date": "2026-12-06",
+        "time": "16:00",
+        "venue": "PAHO Kurt Kucera Rundhalle",
         "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies Wien",
-        "awayTeam": "KAC Floorball",
-        "homeAway": "Home",
-        "opponent": "KAC Floorball",
-        "clubTeamName": "Floorballbunnies Wien",
-        "competitionId": 747,
-        "competitionName": "ÖFBV U17 Jugendliga"
+        "homeTeam": "WFV",
+        "awayTeam": "Floorballbunnies",
+        "homeAway": "Away",
+        "opponent": "WFV",
+        "clubTeamName": "Floorballbunnies",
+        "competitionId": 728,
+        "competitionName": "Wiener U17 Meisterschaft"
       },
       "after": {
-        "id": 16612,
-        "date": "2026-12-19",
-        "time": "16:45",
-        "venue": "Waidmannsdorf",
-        "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies Wien",
-        "awayTeam": "KAC Floorball",
-        "homeAway": "Home",
-        "opponent": "KAC Floorball",
-        "clubTeamName": "Floorballbunnies Wien",
-        "competitionId": 747,
-        "competitionName": "ÖFBV U17 Jugendliga"
+        "id": 16334,
+        "date": "2026-12-06",
+        "time": "16:00",
+        "venue": "PAHO Kurt Kucera Rundhalle",
+        "state": "Finished",
+        "homeTeam": "WFV",
+        "awayTeam": "Floorballbunnies",
+        "homeAway": "Away",
+        "opponent": "WFV",
+        "clubTeamName": "Floorballbunnies",
+        "competitionId": 728,
+        "competitionName": "Wiener U17 Meisterschaft"
       },
       "changes": [
         {
-          "field": "time",
-          "from": null,
-          "to": "16:45"
+          "field": "state",
+          "from": "BeforeGame",
+          "to": "Finished"
         }
       ],
-      "summary": "#16612 (ÖFBV U17 Jugendliga): time: None → '16:45'"
+      "summary": "#16334 (Wiener U17 Meisterschaft): state: 'BeforeGame' → 'Finished'"
     },
     {
-      "id": 16614,
+      "id": 16335,
       "before": {
-        "id": 16614,
-        "date": "2026-12-19",
-        "time": null,
-        "venue": "Waidmannsdorf",
+        "id": 16335,
+        "date": "2026-12-06",
+        "time": "17:30",
+        "venue": "PAHO Kurt Kucera Rundhalle",
+        "state": "BeforeGame",
+        "homeTeam": "Floorballbunnies",
+        "awayTeam": "FBC Dragons",
+        "homeAway": "Home",
+        "opponent": "FBC Dragons",
+        "clubTeamName": "Floorballbunnies",
+        "competitionId": 728,
+        "competitionName": "Wiener U17 Meisterschaft"
+      },
+      "after": {
+        "id": 16335,
+        "date": "2026-12-06",
+        "time": "17:30",
+        "venue": "PAHO Kurt Kucera Rundhalle",
+        "state": "Finished",
+        "homeTeam": "Floorballbunnies",
+        "awayTeam": "FBC Dragons",
+        "homeAway": "Home",
+        "opponent": "FBC Dragons",
+        "clubTeamName": "Floorballbunnies",
+        "competitionId": 728,
+        "competitionName": "Wiener U17 Meisterschaft"
+      },
+      "changes": [
+        {
+          "field": "state",
+          "from": "BeforeGame",
+          "to": "Finished"
+        }
+      ],
+      "summary": "#16335 (Wiener U17 Meisterschaft): state: 'BeforeGame' → 'Finished'"
+    },
+    {
+      "id": 16440,
+      "before": {
+        "id": 16440,
+        "date": "2026-12-05",
+        "time": "18:00",
+        "venue": "Rennerschule",
+        "state": "BeforeGame",
+        "homeTeam": "ASKÖ Unihockey Club Linz",
+        "awayTeam": "Floorballbunnies Wien",
+        "homeAway": "Away",
+        "opponent": "ASKÖ Unihockey Club Linz",
+        "clubTeamName": "Floorballbunnies Wien",
+        "competitionId": 737,
+        "competitionName": "ÖFBV Bundesliga Herren"
+      },
+      "after": {
+        "id": 16440,
+        "date": "2026-12-05",
+        "time": "18:00",
+        "venue": "Rennerschule",
+        "state": "Finished",
+        "homeTeam": "ASKÖ Unihockey Club Linz",
+        "awayTeam": "Floorballbunnies Wien",
+        "homeAway": "Away",
+        "opponent": "ASKÖ Unihockey Club Linz",
+        "clubTeamName": "Floorballbunnies Wien",
+        "competitionId": 737,
+        "competitionName": "ÖFBV Bundesliga Herren"
+      },
+      "changes": [
+        {
+          "field": "state",
+          "from": "BeforeGame",
+          "to": "Finished"
+        }
+      ],
+      "summary": "#16440 (ÖFBV Bundesliga Herren): state: 'BeforeGame' → 'Finished'"
+    },
+    {
+      "id": 16582,
+      "before": {
+        "id": 16582,
+        "date": "2026-12-05",
+        "time": "12:30",
+        "venue": "Sankt Martin",
         "state": "BeforeGame",
         "homeTeam": "VSV Unihockey",
         "awayTeam": "Floorballbunnies Wien",
         "homeAway": "Away",
         "opponent": "VSV Unihockey",
         "clubTeamName": "Floorballbunnies Wien",
-        "competitionId": 747,
-        "competitionName": "ÖFBV U17 Jugendliga"
+        "competitionId": 746,
+        "competitionName": "ÖFBV U14 Jugendliga"
       },
       "after": {
-        "id": 16614,
-        "date": "2026-12-19",
-        "time": "12:45",
-        "venue": "Waidmannsdorf",
-        "state": "BeforeGame",
+        "id": 16582,
+        "date": "2026-12-05",
+        "time": "12:05",
+        "venue": "Sankt Martin",
+        "state": "Finished",
         "homeTeam": "VSV Unihockey",
         "awayTeam": "Floorballbunnies Wien",
         "homeAway": "Away",
         "opponent": "VSV Unihockey",
         "clubTeamName": "Floorballbunnies Wien",
-        "competitionId": 747,
-        "competitionName": "ÖFBV U17 Jugendliga"
+        "competitionId": 746,
+        "competitionName": "ÖFBV U14 Jugendliga"
       },
       "changes": [
         {
           "field": "time",
-          "from": null,
-          "to": "12:45"
+          "from": "12:30",
+          "to": "12:05"
+        },
+        {
+          "field": "state",
+          "from": "BeforeGame",
+          "to": "Finished"
         }
       ],
-      "summary": "#16614 (ÖFBV U17 Jugendliga): time: None → '12:45'"
+      "summary": "#16582 (ÖFBV U14 Jugendliga): time: '12:30' → '12:05'; state: 'BeforeGame' → 'Finished'"
     },
     {
-      "id": 17291,
+      "id": 16584,
       "before": {
-        "id": 17291,
-        "date": "2027-03-14",
-        "time": "11:00",
-        "venue": "Rennerschule",
+        "id": 16584,
+        "date": "2026-12-05",
+        "time": "15:30",
+        "venue": "Sankt Martin",
         "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies",
-        "awayTeam": "UHC Linz Rot",
-        "homeAway": "Home",
-        "opponent": "UHC Linz Rot",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
+        "homeTeam": "FBC Dragons",
+        "awayTeam": "Floorballbunnies Wien",
+        "homeAway": "Away",
+        "opponent": "FBC Dragons",
+        "clubTeamName": "Floorballbunnies Wien",
+        "competitionId": 746,
+        "competitionName": "ÖFBV U14 Jugendliga"
       },
       "after": {
-        "id": 17291,
-        "date": "2027-03-14",
-        "time": "11:00",
-        "venue": "Rennerschule",
-        "state": "BeforeGame",
-        "homeTeam": "Floorballbunnies",
-        "awayTeam": "UHC Linz Weiß",
-        "homeAway": "Home",
-        "opponent": "UHC Linz Weiß",
-        "clubTeamName": "Floorballbunnies",
-        "competitionId": 749,
-        "competitionName": "OÖ U10 + Alpencup"
+        "id": 16584,
+        "date": "2026-12-05",
+        "time": "14:40",
+        "venue": "Sankt Martin",
+        "state": "Finished",
+        "homeTeam": "FBC Dragons",
+        "awayTeam": "Floorballbunnies Wien",
+        "homeAway": "Away",
+        "opponent": "FBC Dragons",
+        "clubTeamName": "Floorballbunnies Wien",
+        "competitionId": 746,
+        "competitionName": "ÖFBV U14 Jugendliga"
       },
       "changes": [
         {
-          "field": "awayTeam",
-          "from": "UHC Linz Rot",
-          "to": "UHC Linz Weiß"
+          "field": "time",
+          "from": "15:30",
+          "to": "14:40"
+        },
+        {
+          "field": "state",
+          "from": "BeforeGame",
+          "to": "Finished"
         }
       ],
-      "summary": "#17291 (OÖ U10 + Alpencup): awayTeam: 'UHC Linz Rot' → 'UHC Linz Weiß'"
+      "summary": "#16584 (ÖFBV U14 Jugendliga): time: '15:30' → '14:40'; state: 'BeforeGame' → 'Finished'"
     }
   ],
   "cancellations": [],

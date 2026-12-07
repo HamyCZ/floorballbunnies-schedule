@@ -1,18 +1,18 @@
 {
-  "probedAt": "2026-11-30T20:14:17Z",
+  "probedAt": "2026-12-07T20:45:54Z",
   "gameCount": 207,
   "clubId": 78,
   "clubName": "Floorballbunnies",
   "timezone": "Europe/Vienna",
   "week": {
-    "mon": "2026-11-30",
-    "sun": "2026-12-06",
-    "games": 5
+    "mon": "2026-12-07",
+    "sun": "2026-12-13",
+    "games": 19
   },
   "weekend": {
-    "sat": "2026-11-30",
-    "sun": "2026-12-06",
-    "games": 5
+    "sat": "2026-12-07",
+    "sun": "2026-12-13",
+    "games": 19
   },
   "clashCategories": [
     "U12 group overlap",
@@ -105,9 +105,8 @@
       "category": "U14 Gro\u00dffeld",
       "slug": "u14-grossfeld",
       "file": "ics/u14-grossfeld.ics",
-      "games": 13,
+      "games": 11,
       "dates": [
-        "2026-12-05",
         "2026-12-13",
         "2027-01-16",
         "2027-02-14",
@@ -142,9 +141,8 @@
       "category": "U17",
       "slug": "u17",
       "file": "ics/u17.ics",
-      "games": 17,
+      "games": 15,
       "dates": [
-        "2026-12-06",
         "2026-12-19",
         "2027-01-23",
         "2027-02-27",
@@ -192,9 +190,8 @@
       "category": "Bundesliga",
       "slug": "bundesliga",
       "file": "ics/bundesliga.ics",
-      "games": 7,
+      "games": 6,
       "dates": [
-        "2026-12-05",
         "2026-12-13",
         "2026-12-20",
         "2027-01-09",
@@ -220,23 +217,23 @@
   ],
   "changes": {
     "hasChanges": true,
-    "comparedAt": "2026-11-30T20:14:17Z",
-    "oldProbedAt": "2026-11-23T22:28:05Z",
-    "newProbedAt": "2026-11-30T20:14:17Z",
+    "comparedAt": "2026-12-07T20:45:54Z",
+    "oldProbedAt": "2026-11-30T20:14:17Z",
+    "newProbedAt": "2026-12-07T20:45:54Z",
     "counts": {
-      "added": 9,
-      "removed": 7,
-      "changed": 3,
+      "added": 0,
+      "removed": 0,
+      "changed": 5,
       "cancellations": 0,
-      "totalEvents": 19
+      "totalEvents": 5
     },
     "note": "Reflects the last successful watch diff (pages/changes.json)."
   },
   "pagesBaseUrl": null,
-  "lastRun": "2026-11-30T20:14:17Z",
-  "nextRun": "2026-12-07T07:17:00Z",
-  "lastRunLabel": "Mon 30 Nov 2026 20:14 UTC",
-  "nextRunLabel": "Mon 07 Dec 2026 07:17 UTC",
+  "lastRun": "2026-12-07T20:45:54Z",
+  "nextRun": "2026-12-14T07:17:00Z",
+  "lastRunLabel": "Mon 07 Dec 2026 20:45 UTC",
+  "nextRunLabel": "Mon 14 Dec 2026 07:17 UTC",
   "theme": "floorballbunnies-dark-lime",
   "fortress": {
     "csp": true,
