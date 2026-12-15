@@ -1,11 +1,11 @@
 {
-  "probedAt": "2026-12-07T20:45:54Z",
+  "probedAt": "2026-12-15T03:36:09Z",
   "gameCount": 207,
   "clubId": 78,
-  "savedAt": "2026-12-07T20:45:54Z",
+  "savedAt": "2026-12-15T03:36:09Z",
   "fetchMetrics": {
-    "calls": 248,
-    "successes": 248,
+    "calls": 249,
+    "successes": 249,
     "retries": 0,
     "sessionNotFound": 0,
     "httpErrors": 0,
@@ -23,9 +23,9 @@
         "successes": 1
       },
       "search_games": {
-        "calls": 39,
+        "calls": 40,
         "retries": 0,
-        "successes": 39
+        "successes": 40
       },
       "get_game": {
         "calls": 207,

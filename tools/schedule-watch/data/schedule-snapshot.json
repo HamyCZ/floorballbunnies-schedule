@@ -4,7 +4,7 @@
   "clubName": "Floorballbunnies",
   "clubSlug": "floorballbunnies",
   "currentSeason": 2026,
-  "probedAt": "2026-12-07T20:45:54Z",
+  "probedAt": "2026-12-15T03:36:09Z",
   "source": "floorballflash-mcp",
   "timezone": "Europe/Vienna",
   "watchFields": [
@@ -79,7 +79,7 @@
       "date": "2026-12-13",
       "time": "11:15",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Wiener Floorballverein",
       "awayTeam": "Floorballbunnies",
       "homeAway": "Away",
@@ -93,7 +93,7 @@
       "date": "2026-12-13",
       "time": "12:30",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "FBC Dragons",
       "awayTeam": "Floorballbunnies",
       "homeAway": "Away",
@@ -695,7 +695,7 @@
       "date": "2026-12-12",
       "time": "12:38",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Floorballbunnies",
       "awayTeam": "WFV Eisbären",
       "homeAway": "Home",
@@ -709,7 +709,7 @@
       "date": "2026-12-12",
       "time": "13:54",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Floorballbunnies",
       "awayTeam": "WFV Pink Panda",
       "homeAway": "Home",
@@ -891,7 +891,7 @@
       "date": "2026-12-13",
       "time": "14:00",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Floorballbunnies",
       "awayTeam": "WFV",
       "homeAway": "Home",
@@ -905,7 +905,7 @@
       "date": "2026-12-13",
       "time": "14:32",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "WFV",
       "awayTeam": "Floorballbunnies",
       "homeAway": "Away",
@@ -1675,7 +1675,7 @@
       "date": "2026-12-13",
       "time": "16:00",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Floorballbunnies Wien",
       "awayTeam": "ASKÖ Unihockey Club Linz",
       "homeAway": "Home",
@@ -1953,7 +1953,7 @@
     {
       "id": 16646,
       "date": "2026-12-20",
-      "time": null,
+      "time": "12:00",
       "venue": "PAHO Kurt Kucera Rundhalle",
       "state": "BeforeGame",
       "homeTeam": "UHC Alligator Rum",
@@ -1967,7 +1967,7 @@
     {
       "id": 16649,
       "date": "2026-12-20",
-      "time": null,
+      "time": "13:15",
       "venue": "PAHO Kurt Kucera Rundhalle",
       "state": "BeforeGame",
       "homeTeam": "Floorballbunnies Wien",
@@ -2261,7 +2261,7 @@
     {
       "id": 17362,
       "date": "2027-02-06",
-      "time": null,
+      "time": "13:15",
       "venue": "Sporthalle Neu-Rum",
       "state": "BeforeGame",
       "homeTeam": "UHC Alligator Rum",
@@ -2345,7 +2345,7 @@
     {
       "id": 17381,
       "date": "2027-02-06",
-      "time": null,
+      "time": "12:30",
       "venue": "Sporthalle Neu-Rum",
       "state": "BeforeGame",
       "homeTeam": "Floorballbunnies Wien",
@@ -2359,9 +2359,9 @@
     {
       "id": 17671,
       "date": "2026-12-12",
-      "time": "11:00",
+      "time": "11:40",
       "venue": "Rennerschule",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Salzburg Star Bulls",
       "awayTeam": "Floorballbunnies",
       "homeAway": "Away",
@@ -2373,9 +2373,9 @@
     {
       "id": 17676,
       "date": "2026-12-12",
-      "time": "12:00",
+      "time": "12:20",
       "venue": "Rennerschule",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "UHC Linz Rot",
       "awayTeam": "Floorballbunnies",
       "homeAway": "Away",
@@ -2387,9 +2387,9 @@
     {
       "id": 17681,
       "date": "2026-12-12",
-      "time": "12:40",
+      "time": "13:00",
       "venue": "Rennerschule",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "FBC Dragons",
       "awayTeam": "Floorballbunnies",
       "homeAway": "Away",
@@ -2401,9 +2401,9 @@
     {
       "id": 17685,
       "date": "2026-12-12",
-      "time": "13:20",
+      "time": "13:40",
       "venue": "Rennerschule",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "FB Mattigtal Mammuts",
       "awayTeam": "Floorballbunnies",
       "homeAway": "Away",
@@ -2415,9 +2415,9 @@
     {
       "id": 17687,
       "date": "2026-12-12",
-      "time": "13:40",
+      "time": "14:00",
       "venue": "Rennerschule",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "SU Floorball Bad Ischl Grün",
       "awayTeam": "Floorballbunnies",
       "homeAway": "Away",
@@ -2429,9 +2429,9 @@
     {
       "id": 17690,
       "date": "2026-12-12",
-      "time": "14:20",
+      "time": "14:40",
       "venue": "Rennerschule",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "FBV Haag",
       "awayTeam": "Floorballbunnies",
       "homeAway": "Away",
@@ -2443,7 +2443,7 @@
     {
       "id": 17699,
       "date": "2027-01-23",
-      "time": "10:40",
+      "time": "11:00",
       "venue": "Rennerschule",
       "state": "BeforeGame",
       "homeTeam": "SU Floorball Bad Ischl Blau",
@@ -2457,7 +2457,7 @@
     {
       "id": 17704,
       "date": "2027-01-23",
-      "time": "11:40",
+      "time": "12:00",
       "venue": "Rennerschule",
       "state": "BeforeGame",
       "homeTeam": "UHC Linz Weiß",
@@ -2471,7 +2471,7 @@
     {
       "id": 17707,
       "date": "2027-01-23",
-      "time": "12:00",
+      "time": "12:20",
       "venue": "Rennerschule",
       "state": "BeforeGame",
       "homeTeam": "SU Puchkirchen",
@@ -2501,7 +2501,7 @@
       "date": "2026-12-12",
       "time": "09:25",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Floorballbunnies 1",
       "awayTeam": "FBC Dragons 1",
       "homeAway": "Home",
@@ -2515,7 +2515,7 @@
       "date": "2026-12-12",
       "time": "09:50",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "WFV Tiger",
       "awayTeam": "Floorballbunnies 1",
       "homeAway": "Away",
@@ -2529,7 +2529,7 @@
       "date": "2026-12-12",
       "time": "11:05",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "WFV Flamingos",
       "awayTeam": "Floorballbunnies 1",
       "homeAway": "Away",
@@ -2711,7 +2711,7 @@
       "date": "2026-12-12",
       "time": "09:00",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Floorballbunnies 2",
       "awayTeam": "FBC Dragons 2",
       "homeAway": "Home",
@@ -2725,7 +2725,7 @@
       "date": "2026-12-12",
       "time": "10:15",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "WFV Eisbären",
       "awayTeam": "Floorballbunnies 2",
       "homeAway": "Away",
@@ -2739,7 +2739,7 @@
       "date": "2026-12-12",
       "time": "10:40",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "WFV Pink Panda",
       "awayTeam": "Floorballbunnies 2",
       "homeAway": "Away",
@@ -3208,12 +3208,36 @@
       "organizer": "Wiener Floorballbund"
     },
     {
-      "name": "6. Spital Cup",
+      "name": "Westösterreich Qualifikation u10",
       "season": 2026,
       "type": "Tournament",
       "gender": "MIXED",
-      "id": 782,
-      "organizer": "IBK Währing"
+      "id": 785,
+      "organizer": "Tiroler Floorballverband"
+    },
+    {
+      "name": "U14 GF",
+      "season": 2026,
+      "type": "League",
+      "gender": "MIXED",
+      "id": 784,
+      "organizer": "Kärntner Floorballverband"
+    },
+    {
+      "name": "Westösterreich Qualifikation u12",
+      "season": 2026,
+      "type": "Tournament",
+      "gender": "MIXED",
+      "id": 787,
+      "organizer": "Tiroler Floorballverband"
+    },
+    {
+      "name": "Junior Cup Feldkirch U12",
+      "season": 2026,
+      "type": "Tournament",
+      "gender": "MIXED",
+      "id": 786,
+      "organizer": "HFC Feldkirch Knights"
     },
     {
       "name": "U14 Cup II",
@@ -3238,6 +3262,14 @@
       "gender": "MIXED",
       "id": 775,
       "organizer": "Tiroler Floorballverband"
+    },
+    {
+      "name": "6. Spital Cup",
+      "season": 2026,
+      "type": "Tournament",
+      "gender": "MIXED",
+      "id": 782,
+      "organizer": "IBK Währing"
     },
     {
       "name": "SLO DP U11",
@@ -3377,8 +3409,8 @@
     }
   ],
   "fetchMetrics": {
-    "calls": 248,
-    "successes": 248,
+    "calls": 249,
+    "successes": 249,
     "retries": 0,
     "sessionNotFound": 0,
     "httpErrors": 0,
@@ -3396,9 +3428,9 @@
         "successes": 1
       },
       "search_games": {
-        "calls": 39,
+        "calls": 40,
         "retries": 0,
-        "successes": 39
+        "successes": 40
       },
       "get_game": {
         "calls": 207,
