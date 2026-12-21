@@ -4,7 +4,7 @@
   "clubName": "Floorballbunnies",
   "clubSlug": "floorballbunnies",
   "currentSeason": 2026,
-  "probedAt": "2026-12-15T03:36:09Z",
+  "probedAt": "2026-12-21T16:52:03Z",
   "source": "floorballflash-mcp",
   "timezone": "Europe/Vienna",
   "watchFields": [
@@ -1689,7 +1689,7 @@
       "date": "2026-12-20",
       "time": "19:00",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Floorballbunnies Wien",
       "awayTeam": "FBC Dragons II",
       "homeAway": "Home",
@@ -1783,6 +1783,34 @@
       "competitionName": "ÖFBV Bundesliga Herren"
     },
     {
+      "id": 16578,
+      "date": "2026-11-07",
+      "time": "09:00",
+      "venue": "PAHO Kurt Kucera Rundhalle",
+      "state": "Finished",
+      "homeTeam": "HFC Feldkirch",
+      "awayTeam": "Floorballbunnies Wien",
+      "homeAway": "Away",
+      "opponent": "HFC Feldkirch",
+      "clubTeamName": "Floorballbunnies Wien",
+      "competitionId": 746,
+      "competitionName": "ÖFBV U14 Jugendliga"
+    },
+    {
+      "id": 16579,
+      "date": "2026-11-07",
+      "time": "10:00",
+      "venue": "PAHO Kurt Kucera Rundhalle",
+      "state": "Finished",
+      "homeTeam": "Floorballbunnies Wien",
+      "awayTeam": "Wiener Floorball Verein",
+      "homeAway": "Home",
+      "opponent": "Wiener Floorball Verein",
+      "clubTeamName": "Floorballbunnies Wien",
+      "competitionId": 746,
+      "competitionName": "ÖFBV U14 Jugendliga"
+    },
+    {
       "id": 16582,
       "date": "2026-12-05",
       "time": "12:05",
@@ -1813,7 +1841,7 @@
     {
       "id": 16591,
       "date": "2027-03-13",
-      "time": null,
+      "time": "12:55",
       "venue": "Rennerschule",
       "state": "BeforeGame",
       "homeTeam": "Floorballbunnies Wien",
@@ -1827,7 +1855,7 @@
     {
       "id": 16594,
       "date": "2027-03-13",
-      "time": null,
+      "time": "14:45",
       "venue": "Rennerschule",
       "state": "BeforeGame",
       "homeTeam": "UHC Alligator Rum",
@@ -1841,9 +1869,9 @@
     {
       "id": 16612,
       "date": "2026-12-19",
-      "time": "16:45",
+      "time": null,
       "venue": "Waidmannsdorf",
-      "state": "BeforeGame",
+      "state": "Disciplinary",
       "homeTeam": "Floorballbunnies Wien",
       "awayTeam": "KAC Floorball",
       "homeAway": "Home",
@@ -1855,9 +1883,9 @@
     {
       "id": 16614,
       "date": "2026-12-19",
-      "time": "12:45",
+      "time": null,
       "venue": "Waidmannsdorf",
-      "state": "BeforeGame",
+      "state": "Disciplinary",
       "homeTeam": "VSV Unihockey",
       "awayTeam": "Floorballbunnies Wien",
       "homeAway": "Away",
@@ -1955,7 +1983,7 @@
       "date": "2026-12-20",
       "time": "12:00",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "UHC Alligator Rum",
       "awayTeam": "Floorballbunnies Wien",
       "homeAway": "Away",
@@ -1969,7 +1997,7 @@
       "date": "2026-12-20",
       "time": "13:15",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Disciplinary",
       "homeTeam": "Floorballbunnies Wien",
       "awayTeam": "VSV Unihockey",
       "homeAway": "Home",
@@ -2008,8 +2036,8 @@
     },
     {
       "id": 16656,
-      "date": "2026-01-17",
-      "time": null,
+      "date": "2027-01-17",
+      "time": "12:00",
       "venue": "Sporthalle Neu-Rum",
       "state": "BeforeGame",
       "homeTeam": "Floorballbunnies Wien",
@@ -2022,8 +2050,8 @@
     },
     {
       "id": 16659,
-      "date": "2026-01-17",
-      "time": null,
+      "date": "2027-01-17",
+      "time": "14:30",
       "venue": "Sporthalle Neu-Rum",
       "state": "BeforeGame",
       "homeTeam": "Floorballbunnies Wien",
@@ -2233,9 +2261,9 @@
     {
       "id": 17354,
       "date": "2026-12-19",
-      "time": "12:30",
+      "time": "13:50",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "Floorballbunnies Wien",
       "awayTeam": "Wiener Floorball Verein",
       "homeAway": "Home",
@@ -2247,9 +2275,9 @@
     {
       "id": 17357,
       "date": "2026-12-19",
-      "time": "13:15",
+      "time": "12:55",
       "venue": "PAHO Kurt Kucera Rundhalle",
-      "state": "BeforeGame",
+      "state": "Finished",
       "homeTeam": "UHC Alligator Rum",
       "awayTeam": "Floorballbunnies Wien",
       "homeAway": "Away",
@@ -2915,9 +2943,23 @@
       "clubTeamName": "Floorballbunnies 2",
       "competitionId": 772,
       "competitionName": "Wiener U10 Assist Meisterschaft"
+    },
+    {
+      "id": 18345,
+      "date": "2027-03-14",
+      "time": null,
+      "venue": "Alterlaa",
+      "state": "BeforeGame",
+      "homeTeam": "UHC Alligator Rum",
+      "awayTeam": "Floorballbunnies Wien",
+      "homeAway": "Away",
+      "opponent": "UHC Alligator Rum",
+      "clubTeamName": "Floorballbunnies Wien",
+      "competitionId": 744,
+      "competitionName": "ÖFBV U17w Jugendliga"
     }
   ],
-  "gameCount": 207,
+  "gameCount": 210,
   "competitionsChecked": [
     {
       "name": "U10 Cup I",
@@ -3104,14 +3146,6 @@
       "organizer": "Österreichischer Floorballverband"
     },
     {
-      "name": "ÖFBV U17 Jugendliga",
-      "season": 2026,
-      "type": "League",
-      "gender": "MALE",
-      "id": 747,
-      "organizer": "Österreichischer Floorballverband"
-    },
-    {
       "name": "OÖ U 8",
       "season": 2026,
       "type": "League",
@@ -3128,12 +3162,12 @@
       "organizer": "Österreichischer Floorballverband"
     },
     {
-      "name": "Alligator Future Cup u10",
+      "name": "ÖFBV U17 Jugendliga",
       "season": 2026,
-      "type": "Tournament",
-      "gender": "MIXED",
-      "id": 776,
-      "organizer": "Tiroler Floorballverband"
+      "type": "League",
+      "gender": "MALE",
+      "id": 747,
+      "organizer": "Österreichischer Floorballverband"
     },
     {
       "name": "SLO DP U15",
@@ -3208,6 +3242,14 @@
       "organizer": "Wiener Floorballbund"
     },
     {
+      "name": "Alligator Future Cup u10 I",
+      "season": 2026,
+      "type": "Tournament",
+      "gender": "MIXED",
+      "id": 776,
+      "organizer": "Tiroler Floorballverband"
+    },
+    {
       "name": "Westösterreich Qualifikation u10",
       "season": 2026,
       "type": "Tournament",
@@ -3264,20 +3306,36 @@
       "organizer": "Tiroler Floorballverband"
     },
     {
-      "name": "6. Spital Cup",
-      "season": 2026,
-      "type": "Tournament",
-      "gender": "MIXED",
-      "id": 782,
-      "organizer": "IBK Währing"
-    },
-    {
       "name": "SLO DP U11",
       "season": 2026,
       "type": "League",
       "gender": "MIXED",
       "id": 766,
       "organizer": "Slovenian Floorball Association"
+    },
+    {
+      "name": "Alligator Future Cup u10 II",
+      "season": 2026,
+      "type": "Tournament",
+      "gender": "MIXED",
+      "id": 788,
+      "organizer": "Tiroler Floorballverband"
+    },
+    {
+      "name": "ÖFBV Masters 35",
+      "season": 2026,
+      "type": "League",
+      "gender": "MIXED",
+      "id": 789,
+      "organizer": "Österreichischer Floorballverband"
+    },
+    {
+      "name": "ÖFBV Masters 45",
+      "season": 2026,
+      "type": "League",
+      "gender": "MIXED",
+      "id": 790,
+      "organizer": "Österreichischer Floorballverband"
     },
     {
       "name": "Wiener Grossfeldliga",
@@ -3409,8 +3467,8 @@
     }
   ],
   "fetchMetrics": {
-    "calls": 249,
-    "successes": 249,
+    "calls": 254,
+    "successes": 254,
     "retries": 0,
     "sessionNotFound": 0,
     "httpErrors": 0,
@@ -3428,14 +3486,14 @@
         "successes": 1
       },
       "search_games": {
-        "calls": 40,
+        "calls": 42,
         "retries": 0,
-        "successes": 40
+        "successes": 42
       },
       "get_game": {
-        "calls": 207,
+        "calls": 210,
         "retries": 0,
-        "successes": 207
+        "successes": 210
       }
     }
   }
